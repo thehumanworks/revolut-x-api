@@ -59,3 +59,7 @@ pnpm-debug.log*
 
 # Claude Code
 .claude/
+
+# Nix build outputs
+/result
+/result-*
