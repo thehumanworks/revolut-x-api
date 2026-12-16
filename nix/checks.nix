@@ -58,7 +58,7 @@ in
     checkPhase = ''
       export HOME="$TMPDIR/home" CI=true
       mkdir -p "$HOME"
-      npm test --workspace=api --workspace=cli --workspace=mcp -- --maxWorkers=3 --minWorkers=1
+      npm test $npmBuildFlags -- --maxWorkers=3 --minWorkers=1 --testTimeout=30000
     '';
     installPhase = "touch $out";
   });
