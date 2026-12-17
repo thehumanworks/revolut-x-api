@@ -23,6 +23,7 @@ data/
 .env.development.local
 .env.test.local
 .env.production.local
+private.pem
 
 # MCP packaging build output
 mcp/packaging/mcpb/stage/
@@ -59,3 +60,7 @@ pnpm-debug.log*
 
 # Claude Code
 .claude/
+
+# Nix build outputs
+/result
+/result-*

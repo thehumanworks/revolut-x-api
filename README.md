@@ -15,6 +15,17 @@ Monorepo for open-source tooling around the [Revolut X](https://exchange.revolut
 
 ## Quick Start
 
+### Nix
+
+Run the CLI on Apple Silicon macOS or on 64-bit ARM or x86 Linux.
+
+```bash
+nix run github:thehumanworks/revolut-x-api/nix#cli -- --help
+```
+
+The [Nix guide](nix/README.md) covers all four packages, system-wide installation,
+and the optional Home Manager module for skills and MCP registration.
+
 ### MCP Server (Claude Desktop / Claude Code)
 
 Build both the API and MCP packages:
